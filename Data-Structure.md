@@ -51,6 +51,11 @@
             parentCommentId: 'comment2',
             rootCommentId: 'comment1',
           },
+          comment4: {
+            createdAt: 12345678, // timestamp
+            createdBy: null, // anonymous
+            content: 'Comment 4', // sanitized markdown
+          },
         },
       },
       plugins: {
