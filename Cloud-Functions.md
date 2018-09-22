@@ -1,0 +1,6 @@
+- userSignUp({ email, password })
+- userSignIn({ email, password })
+- userSignOut()
+- userProfileUpdate({ userId, ...otherFields })
+- commentPost({ content, parentId, rootId, createdBy })
+- commentDelete({ id })
