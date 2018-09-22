@@ -32,6 +32,7 @@
       },
       pages: {
         page1: {
+          count: 4,
           comment1: {
             createdAt: 12345678, // timestamp
             createdBy: 'user1', // website user id
