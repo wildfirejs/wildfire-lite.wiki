@@ -2,5 +2,3 @@
 - userSignIn({ email, password })
 - userSignOut({ userId })
 - userProfileUpdate({ userId, ...otherFields })
-- commentPost({ content, parentId, rootId, createdBy })
-- commentDelete({ id })
