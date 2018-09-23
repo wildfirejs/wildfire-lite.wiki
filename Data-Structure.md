@@ -22,12 +22,17 @@
         },
       },
       users: {
-        user1: {
-          createdAt: 12345678, // timestamp
-          email: 'user1@wildfire.js.org',
+        [encoded 'user1@wildfire.js.org']: {
           password: 'jklz24£$%!dfjklz', // encoded
+          createdAt: 12345678, // timestamp
+          sessionID: 'jla93£jkldeqf',
+        },
+      },
+      profiles: {
+        [encoded 'user1@wildfire.js.org']: {
           displayName: 'User 1',
           photoURL: 'https://example.com/avatar1.png',
+          online: false,
         },
       },
       pages: {
